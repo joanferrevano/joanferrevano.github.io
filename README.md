@@ -1,7 +1,7 @@
 # Joan Ferre — Portfolio
 
 Portfolio personal de programación y edición de vídeo:
-<https://joanferrevano.github.io/joanferre/>
+<https://joanferrevano.github.io/>
 
 Sitio estático en HTML, CSS y JavaScript, sin framework, dependencias ni compilación.
 Publicado con GitHub Pages.

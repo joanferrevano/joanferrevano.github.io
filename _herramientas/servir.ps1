@@ -5,7 +5,7 @@
 param([int]$Port = 8765)
 
 $root = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..')).TrimEnd('\') + '\'
-$published = 'https://joanferrevano.github.io/joanferre/'
+$published = 'https://joanferrevano.github.io/'
 $types = @{
   '.html' = 'text/html; charset=utf-8'; '.css' = 'text/css; charset=utf-8'; '.js' = 'text/javascript; charset=utf-8'
   '.xml' = 'application/xml'; '.pdf' = 'application/pdf'; '.png' = 'image/png'; '.webp' = 'image/webp'
